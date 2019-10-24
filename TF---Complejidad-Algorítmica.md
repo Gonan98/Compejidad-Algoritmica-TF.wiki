@@ -3,6 +3,9 @@
 ## Índice
 ## Objetivo del Estudiante (Student Outcome)
 ## Estado del Arte: De los algoritmos revisados para el trabajo
+### Algoritmo 1
+### Algoritmo 2
+### Algoritmo 3
 ## Aporte: Demuestra ética profesional en el ejercicio de la profesión
 _analiza y muestra la importancia de hallar la complejidad algorítmica considerando a los algoritmos como tecnología_
 ## Diseño de Aplicativo para Pruebas
