@@ -31,7 +31,7 @@ Este algoritmo es un empaquetamiento por niveles. Se tiene un conjunto de cajas 
 
 (vista frontal)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/p1.png)
 (vista lateral)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/p2.PNG)
-(vista de arriba)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/p2.PNG))
+(vista de arriba)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/p3.PNG)
 ![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/p4.PNG)
 ### Algoritmo 3
 ## Aporte: Demuestra ética profesional en el ejercicio de la profesión
