@@ -27,6 +27,12 @@ Una vez completado una fila de piezas, se generará una nueva fila en el máximo
 (3)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/NFDH4.png)
 
 ### Algoritmo 2
+Este algoritmo es un empaquetamiento por niveles. Se tiene un conjunto de cajas para empaquetar, dichas cajas son ordenadas de manera decresciente respecto a su volumen y colocadas una al lado de la otra hasta que no haya espacio horizontalmente. Cuando se acabe el espacio horizontal, se procede a poner la siguiente caja encima de la primera y se repite el primer paso (Colocarla horizontalmente). Luego cuando se haya llegado a la maxima altura, se coloca la siguiente caja una posicion adelante de la de mayor volumen puesta anteriormente y se repiten los dos pasos anteriores.
+
+![vista frontal](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/p1.png)
+![vista lateral](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/p2.PNG)
+![vista de arriba](![vista lateral](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/p2.PNG))
+![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/p4.PNG)
 ### Algoritmo 3
 ## Aporte: Demuestra ética profesional en el ejercicio de la profesión
 _analiza y muestra la importancia de hallar la complejidad algorítmica considerando a los algoritmos como tecnología_
