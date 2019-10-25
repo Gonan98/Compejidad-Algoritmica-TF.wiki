@@ -23,6 +23,7 @@ Una vez completado una fila de piezas, se generará una nueva fila en el máximo
 
 (1)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/NFDH2.png)
 (2)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/NFDH3.png)
+
 (3)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/NFDH4.png)
 
 ### Algoritmo 2
