@@ -7,23 +7,24 @@ El problema empaquetado es muy frecuente en este sector logístico. La frecuenci
 En este proyecto se implementará 3 algoritmos de empaquetamiento 3D para poder darle solución a un problema real, mostrando su funcionamiento y complejidad, así como también poner en práctica los conocimientos adquiridos en el curso en términos de complejidad algorítmica.
 
 ## Índice
+* [Introducción](https://github.com/Gonan98/Compejidad-Algoritmica-TF/wiki/TF---Complejidad-Algor%C3%ADtmica#introducci%C3%B3n)
+* [Objetivo del Estudiante (Student Outcome)](https://github.com/Gonan98/Compejidad-Algoritmica-TF/wiki/TF---Complejidad-Algor%C3%ADtmica#objetivo-del-estudiante-student-outcome)
+* [Estado del Arte](https://github.com/Gonan98/Compejidad-Algoritmica-TF/wiki/TF---Complejidad-Algor%C3%ADtmica#estado-del-arte-de-los-algoritmos-revisados-para-el-trabajo)
 ## Objetivo del Estudiante (Student Outcome)
 ## Estado del Arte: De los algoritmos revisados para el trabajo
 ### Algoritmo 1 - NFDH 3D
-El algoritmo que se implementará sigue la heurística de empaquetamiento por estanterías, pasando de un espacio 2D a uno 3D. NFDH o Next-Fit Decreasing Height, ordena las piezas de mayor a menor altura y se colocan continuamente para poder llenar el contenedor. 
+El NFDH o Next-Fit Decreasing Height, es un algoritmo básico de empaquetamiento por niveles. En dos dimensiones funciona de manera sencilla. Las n piezas rectangulares (R) se ordenan de mayor a menor altura y se coloca el primero en la parte inferior izquierda de la plancha. Luego, se evaluará cada pieza Ri donde i = {1,2,3,...n-1}, si la pieza puede caber a la derecha de la anterior, entonces se colocará, sí no, se subirá un nivel sólo si el alto de la plancha es mayor al alto del nuevo nivel. Si esta última condición no se cumple, se creará una nueva plantilla y se colocara a R en la parte inferior izquierda de la plancha.
 
-![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/NFDH1.png)
+El algoritmo que se implementará para resolver la problemática sigue la heurística de empaquetamiento por estanterías, pasando de un espacio 2D a uno 3D. NFDH, o Next-Fit Decreasing Height, ordena las piezas de mayor a menor altura y se colocan continuamente para poder llenar el contenedor. 
 
-Una vez completado una fila de piezas, se generará una nueva fila en el máximo ancho que generó la anterior. Esto daría origen a la vista en tres dimensiones que es lo que busca el trabajo.
+![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/NFDH1.png)
 
-![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/NFDH2.png)
-![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/NFDH3.png)
+Una vez completado una fila de piezas, se generará una nueva fila en el máximo ancho que generó la anterior. Esto daría origen a la vista en tres dimensiones que es lo que busca el trabajo. Cuando un nivel de la estantería este lleno, se subirá un nivel y se repetirá el proceso. Cuando ya no pueda ingresar ninguna pieza más en el contenedor, se generará otro contenedor y colocaremos las piezas faltantes con el mismo método. Este algoritmo es rápido y puede procesar grandes cantidades de piezas, sin embargo, tiene un desperdicio de volumen muy grande.
 
-Cuando un nivel de la estantería este lleno, se subirá un nivel y se repetirá el proceso. Cuando ya no pueda ingresar ninguna pieza más en el contenedor, se generará otro contenedor y colocaremos las piezas faltantes con el mismo método.
+(1)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/NFDH2.png)
+(2)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/NFDH3.png)
+(3)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/NFDH4.png)
 
-![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/NFDH4.png)
-
-Este algoritmo es rápido y puede procesar grandes cantidades de piezas, sin embargo, tiene un desperdicio de volumen muy grande.
 ### Algoritmo 2
 ### Algoritmo 3
 ## Aporte: Demuestra ética profesional en el ejercicio de la profesión
