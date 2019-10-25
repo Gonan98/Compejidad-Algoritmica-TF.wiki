@@ -9,7 +9,21 @@ En este proyecto se implementará 3 algoritmos de empaquetamiento 3D para poder 
 ## Índice
 ## Objetivo del Estudiante (Student Outcome)
 ## Estado del Arte: De los algoritmos revisados para el trabajo
-### Algoritmo 1
+### Algoritmo 1 - NFDH 3D
+El algoritmo que se implementará sigue la heurística de empaquetamiento por estanterías, pasando de un espacio 2D a uno 3D. NFDH o Next-Fit Decreasing Height, ordena las piezas de mayor a menor altura y se colocan continuamente para poder llenar el contenedor. 
+
+![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/NFDH1.png)
+
+Una vez completado una fila de piezas, se generará una nueva fila en el máximo ancho que generó la anterior. Esto daría origen a la vista en tres dimensiones que es lo que busca el trabajo.
+
+![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/NFDH2.png)
+![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/NFDH3.png)
+
+Cuando un nivel de la estantería este lleno, se subirá un nivel y se repetirá el proceso. Cuando ya no pueda ingresar ninguna pieza más en el contenedor, se generará otro contenedor y colocaremos las piezas faltantes con el mismo método.
+
+![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/NFDH4.png)
+
+Este algoritmo es rápido y puede procesar grandes cantidades de piezas, sin embargo, tiene un desperdicio de volumen muy grande.
 ### Algoritmo 2
 ### Algoritmo 3
 ## Aporte: Demuestra ética profesional en el ejercicio de la profesión
