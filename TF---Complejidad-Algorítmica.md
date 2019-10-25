@@ -11,6 +11,7 @@ En este proyecto se implementará 3 algoritmos de empaquetamiento 3D para poder 
 * [Objetivo del Estudiante (Student Outcome)](https://github.com/Gonan98/Compejidad-Algoritmica-TF/wiki/TF---Complejidad-Algor%C3%ADtmica#objetivo-del-estudiante-student-outcome)
 * [Estado del Arte](https://github.com/Gonan98/Compejidad-Algoritmica-TF/wiki/TF---Complejidad-Algor%C3%ADtmica#estado-del-arte-de-los-algoritmos-revisados-para-el-trabajo)
 ## Objetivo del Estudiante (Student Outcome)
+Este trabajo final tiene como objetivo poder aplicar algoritmos eficientes para la solucion de problemas reales. Tener un juicio crítico a la hora de tomar decisiones para soluciones en cualquier ámbito. Además reconocer responsabilidades éticas y profesionales.
 ## Estado del Arte: De los algoritmos revisados para el trabajo
 ### Algoritmo 1 - NFDH 3D
 El NFDH o Next-Fit Decreasing Height, es un algoritmo básico de empaquetamiento por niveles. En dos dimensiones funciona de manera sencilla. Las n piezas rectangulares (R) se ordenan de mayor a menor altura y se coloca el primero en la parte inferior izquierda de la plancha. Luego, se evaluará cada pieza Ri donde i = {1,2,3,...n-1}, si la pieza puede caber a la derecha de la anterior, entonces se colocará, sí no, se subirá un nivel sólo si el alto de la plancha es mayor al alto del nuevo nivel. Si esta última condición no se cumple, se creará una nueva plantilla y se colocara a R en la parte inferior izquierda de la plancha.
