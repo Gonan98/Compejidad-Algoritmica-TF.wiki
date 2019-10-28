@@ -35,6 +35,13 @@ Este algoritmo es un empaquetamiento por niveles. Se tiene un conjunto de cajas 
 (vista de arriba)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/p3.PNG)
 ![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/p4.PNG)
 ### Algoritmo 3
+Este Algoritmo de empaquetamiento en 3D consiste en ordenar un conjunto de cajas de mayor a menor volumen, luego la primera caja debe ser coloca en la coordenada 0, 0, 0 y la siguiente caja se coloca encima. Se debe obtener el mayor ancho y largo, los cuales nos permitirán colocar las cajas en la siguiente fila y columna respectivamente. Cuando la caja sobrepase la altura del contenedor debe ser colocado en la siguiente fila, tomando en consideración el ancho máximo y así hasta terminar toda la columna. Finalmente al pasar a la siguiente columna se debe considerar el largo máximo como coordenada x de la caja. Este proceso se repetirá hasta colocar las demás cajas.
+
+(1)![](https://raw.githubusercontent.com/Gonan98/Compejidad-Algoritmica-TF/master/Im%C3%A1genes/1.png)
+(2)![](https://raw.githubusercontent.com/Gonan98/Compejidad-Algoritmica-TF/master/Im%C3%A1genes/2.png)
+(3)![](https://raw.githubusercontent.com/Gonan98/Compejidad-Algoritmica-TF/master/Im%C3%A1genes/3.png)
+(4)![](https://raw.githubusercontent.com/Gonan98/Compejidad-Algoritmica-TF/master/Im%C3%A1genes/4.png)
+
 ## Aporte: Demuestra ética profesional en el ejercicio de la profesión
 _analiza y muestra la importancia de hallar la complejidad algorítmica considerando a los algoritmos como tecnología_
 ## Diseño de Aplicativo para Pruebas
