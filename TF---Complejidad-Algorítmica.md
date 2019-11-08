@@ -10,6 +10,7 @@ En este proyecto se implementará 3 algoritmos de empaquetamiento 3D para poder 
 * [Introducción](https://github.com/Gonan98/Compejidad-Algoritmica-TF/wiki/TF---Complejidad-Algor%C3%ADtmica#introducci%C3%B3n)
 * [Objetivo del Estudiante (Student Outcome)](https://github.com/Gonan98/Compejidad-Algoritmica-TF/wiki/TF---Complejidad-Algor%C3%ADtmica#objetivo-del-estudiante-student-outcome)
 * [Estado del Arte](https://github.com/Gonan98/Compejidad-Algoritmica-TF/wiki/TF---Complejidad-Algor%C3%ADtmica#estado-del-arte-de-los-algoritmos-revisados-para-el-trabajo)
+* [Aporte](https://github.com/Gonan98/Compejidad-Algoritmica-TF/wiki/TF---Complejidad-Algor%C3%ADtmica#aporte-demuestra-%C3%A9tica-profesional-en-el-ejercicio-de-la-profesi%C3%B3n)
 ## Objetivo del Estudiante (Student Outcome)
 Este trabajo final tiene como objetivo poder aplicar algoritmos eficientes para la solucion de problemas reales. Tener un juicio crítico a la hora de tomar decisiones para soluciones en cualquier ámbito. Además reconocer responsabilidades éticas y profesionales.
 ## Estado del Arte: De los algoritmos revisados para el trabajo
@@ -44,8 +45,135 @@ Este Algoritmo de empaquetamiento en 3D consiste en ordenar un conjunto de cajas
 
 ## Aporte: Demuestra ética profesional en el ejercicio de la profesión
 _analiza y muestra la importancia de hallar la complejidad algorítmica considerando a los algoritmos como tecnología_
+
+Saber la complejidad algorítmica es de suma importancia en un contexto real, ya que podremos saber si con cantidades mayores de datos el algoritmo funcionará rápidamente. El conocer la complejidad algorítmica de cada algoritmo nos ayudará a escoger una mejor opción de solución para algún problema, buscando siempre que demoré la menor cantidad de tiempo.
 ## Diseño de Aplicativo para Pruebas
 _Presenta pseudocódigo de algoritmos que resuelvan el problema tratado, y demuestra responsabilidad en el diseño, implementación y validación de la solución y casos de prueba._
+
+Primer pseudocodigo:
+
+```python
+   def NFDH(arr, an, al, la) 
+    nC = 1
+    volumen = arr[0].ancho * arr[0].alto * arr[0].largo 
+    arr[0].C = nC
+    xmax = arr[0].largo
+    xant = 0
+    zn = arr[0].alto
+    zant = 0
+    for i in range(1, len(arr)) 
+        volumen += arr[i].ancho * arr[i].alto * arr[0].largo 
+        w = arr[i-1].y + arr[i-1].ancho + arr[i].ancho
+        if xant + arr[i].largo <= la 
+            arr[i].C = nC
+            if w <= an 
+                if xmax < xant + arr[i].largo  xmax = xant + arr[i].largo
+                arr[i].x = xant
+                arr[i].y = arr[i-1].y + arr[i-1].ancho
+                arr[i].z = zant
+            elif arr[i].largo+xmax <= la 
+                arr[i].x = xmax
+                xant = xmax
+                arr[i].y = 0
+                arr[i].z = zant
+                xmax = xmax + arr[i].largo
+            elif arr[i].alto + zn <= al 
+                arr[i].x = 0
+                arr[i].y = 0
+                zant = zn
+                arr[i].z = arr[i].alto + zn
+                zn = arr[i].z
+                arr[i].C = nC
+            else 
+                nC += 1
+                arr[i].C = nC
+                xmax = arr[i].largo
+                xant = 0
+                zn = arr[i].alto
+                zant = 0
+        elif arr[i].alto + zn <= al 
+            arr[i].x = 0
+            arr[i].y = 0
+            zant = zn
+            arr[i].z = arr[i].alto + zn
+            zn = arr[i].z
+            arr[i].C = nC
+        else 
+            nC += 1
+            arr[i].C = nC
+            xmax = arr[i].largo
+            xant = 0
+            zn = arr[i].alto
+            zant = 0
+            
+    return arr, nC, volumen
+```
+
+```python
+def Algoritmo3(arr, an, al, la):
+    nC = 1
+    volumen = arr[0].ancho * arr[0].alto * arr[0].largo 
+    arr[0].C = nC
+    
+    xmax = arr[0].largo
+    
+    ymax = arr[0].ancho
+
+    for i in range(1, len(arr)):
+        
+        volumen += arr[i].ancho * arr[i].alto * arr[i].largo 
+        
+        if arr[i-1].x + arr[i].largo <= la:
+            if  arr[i].ancho + arr[i-1].y <= an:
+                if arr[i].alto + arr[i-1].z +arr[i-1].alto <= al:
+                    arr[i].C = nC
+                    if xmax < arr[i-1].x + arr[i].largo: xmax = arr[i-1].x + arr[i].largo
+                    if ymax < arr[i-1].y + arr[i].ancho: ymax = arr[i-1].y + arr[i].ancho
+                    arr[i].x = arr[i-1].x
+                    arr[i].y = arr[i-1].y
+                    arr[i].z = arr[i-1].z + arr[i-1].alto
+                else:
+                    if  arr[i].ancho + ymax <= an:  
+                        arr[i].C = nC
+                        arr[i].x = arr[i-1].x
+                        arr[i].y = ymax
+                        arr[i].z = 0 
+                        ymax = arr[i].y + arr[i].ancho
+                        if xmax < arr[i-1].x + arr[i].largo: xmax = arr[i-1].x + arr[i].largo
+                        
+                    else:
+                        if xmax + arr[i].largo <= la:
+                            arr[i].C = nC
+                            arr[i].x = xmax
+                            arr[i].y = 0
+                            arr[i].z = 0
+                            xmax = xmax + arr[i].largo
+                            ymax = arr[i].ancho
+                        else:
+                            xmax = arr[i].largo
+                            ymax = arr[i].ancho
+                            nC += 1
+                            arr[i].C = nC
+                        
+            else:
+                if xmax + arr[i].largo <= la:
+                    arr[i].C = nC
+                    arr[i].x = xmax
+                    arr[i].y = 0
+                    arr[i].z = 0
+                    xmax = xmax + arr[i].largo
+                    ymax = arr[i].ancho
+                else:
+                    xmax = arr[i].largo
+                    ymax = arr[i].ancho
+                    nC += 1
+                    arr[i].C = nC
+        else:
+            nC += 1
+            arr[i].C = nC
+            
+    return arr, nC, volumen
+```
 ## Validación de Resultados y Discusión
 _Muestra tablas comparativas del consumo de recursos de memoria y tiempo._
 ## Conclusiones y Trabajos Futuros
