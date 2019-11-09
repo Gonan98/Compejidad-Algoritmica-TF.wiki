@@ -110,6 +110,57 @@ Primer pseudocodigo:
 ```
 
 ```python
+def Algoritmo2(cajas, contenedorW, contenedorH, contenedorL):
+    quickSort(cajas,0,len(cajas)-1)
+    n = len(cajas)
+    contenedor = 0
+    empacado = [False] * n
+    volumen = 0
+
+    while False in empacado:
+        for actual in range(n):
+            if not empacado[actual]:
+                contenedor+=1
+                cajas[actual].C = contenedor
+                empacado[actual] = True
+                volumen += cajas[actual].Volumen()
+            for i in range(n):
+                if empacado[i]: continue
+                if Cabe(cajas[i], cajas[actual], contenedorW, contenedorH, contenedorL) and not HaySuperpocicion(cajas, empacado, i):
+                    cajas[i].x = cajas[actual].x + cajas[actual].Rotado()[0]
+                    cajas[i].y = cajas[actual].y
+                    cajas[i].z = cajas[actual].z
+                    empacado[i] = True
+                    cajas[i].C = contenedor
+                    volumen += cajas[i].Volumen()
+                    break
+
+            for j in range(n):
+                if empacado[j]: continue
+                if Cabe(cajas[j], cajas[actual], contenedorW, contenedorH, contenedorL) and not HaySuperpocicion(cajas, empacado, j):
+                    cajas[j].x = cajas[actual].x
+                    cajas[j].y = cajas[actual].y + cajas[actual].Rotado()[1]
+                    cajas[j].z = cajas[actual].z
+                    empacado[j] = True
+                    cajas[j].C = contenedor
+                    volumen += cajas[j].Volumen()
+                    break
+
+            for k in range(n):
+                if empacado[k]: continue
+                if Cabe(cajas[k], cajas[actual], contenedorW, contenedorH, contenedorL) and not HaySuperpocicion(cajas, empacado, k):
+                    cajas[k].x = cajas[actual].x
+                    cajas[k].y = cajas[actual].y
+                    cajas[k].z = cajas[actual].z + cajas[actual].Rotado()[2]
+                    empacado[k] = True
+                    cajas[k].C = contenedor
+                    volumen += cajas[k].Volumen()
+                    break
+
+    return cajas, contenedor, volumen
+```
+
+```python
 def Algoritmo3(arr, an, al, la)
     nC = 1
     volumen = arr[0].ancho * arr[0].alto * arr[0].largo 
