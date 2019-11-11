@@ -29,12 +29,12 @@ Una vez completado una fila de piezas, se generará una nueva fila en el máximo
 (3)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/NFDH4.png)
 
 ### Algoritmo 2
-Este algoritmo es un empaquetamiento por niveles. Se tiene un conjunto de cajas para empaquetar, dichas cajas son ordenadas de manera decresciente respecto a su volumen y colocadas una al lado de la otra hasta que no haya espacio horizontalmente. Cuando se acabe el espacio horizontal, se procede a poner la siguiente caja encima de la primera y se repite el primer paso (Colocarla horizontalmente). Luego cuando se haya llegado a la maxima altura, se coloca la siguiente caja una posicion adelante de la de mayor volumen puesta anteriormente y se repiten los dos pasos anteriores.
+Este algoritmo es un empaquetamiento el cual empaca 3 cajas a partir de una caja ya empacada. Se tiene un conjunto de cajas para empaquetar, dichas cajas son ordenadas de manera decresciente respecto a su volumen, se coloca la primera en una esquina luego las 3 siguientes adyacentes a esta (una al eje X, otra al eje Y y la ultima al eje Z). Este algoritmo busca las posibles cajas que puedan caber al lado de su caja adyacente, esto quiere decir que también cambia la orientación de la caja a empaquetar. Cuando no puedan entrar mas cajas, se cambia de contenedor y se sigue empacando de la misma forma.
 
-(vista frontal)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/p1.png)
-(vista lateral)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/p2.PNG)
-(vista de arriba)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/p3.PNG)
-![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/p4.PNG)
+(vista de atras)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/empaquetado2_3.PNG)
+(vista lateral)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/empaquetado2_2.PNG)
+(vista de arriba)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/empaquetado2_5.PNG)
+![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/empaquetado2_1.PNG)
 ### Algoritmo 3
 Este Algoritmo de empaquetamiento en 3D consiste en ordenar un conjunto de cajas de mayor a menor volumen, luego la primera caja debe ser coloca en la coordenada 0, 0, 0 y la siguiente caja se coloca encima. Se debe obtener el mayor ancho y largo, los cuales nos permitirán colocar las cajas en la siguiente fila y columna respectivamente. Cuando la caja sobrepase la altura del contenedor debe ser colocado en la siguiente fila, tomando en consideración el ancho máximo y así hasta terminar toda la columna. Finalmente al pasar a la siguiente columna se debe considerar el largo máximo como coordenada x de la caja. Este proceso se repetirá hasta colocar las demás cajas.
 
