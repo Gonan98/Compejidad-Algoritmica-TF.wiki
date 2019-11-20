@@ -237,7 +237,14 @@ def Algoritmo3(arr, an, al, la)
     return arr, nC, volumen
 ```
 ## Validación de Resultados y Discusión
-_Muestra tablas comparativas del consumo de recursos de memoria y tiempo._
+
+Se realizó pruebas de memoria y tiempo para n = {100, 1000, 10000, 100000}, donde n es el numero de cajas a empaquetar. El resultado es el siguiente:
+
+![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/tabla.png)
+
+Como se puede observar para el algoritmo 2 el tiempo de espera para 10000 y 100000 cajas es mayor a 1 hora, sin embargo los demás algoritmos promedian el segundo para 100000 cajas.
+
+En uso de memoria, el algoritmo 1 es el que menor recursos de memoria solicita. Teniendo un máximo de 129 Mb aproximadamente cuando tenemos 100000 cajas.
 
 ## Conclusiones y Trabajos Futuros
 _Emite juicios considerando el impacto de la solución propuesta en el contexto global, impacto social, ambiental y económico_
