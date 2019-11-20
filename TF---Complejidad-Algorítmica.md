@@ -44,16 +44,25 @@ Este Algoritmo de empaquetamiento en 3D consiste en ordenar un conjunto de cajas
 (4)![](https://raw.githubusercontent.com/Gonan98/Compejidad-Algoritmica-TF/master/Im%C3%A1genes/4.png)
 
 ## Aporte: Demuestra ética profesional en el ejercicio de la profesión
-_analiza y muestra la importancia de hallar la complejidad algorítmica considerando a los algoritmos como tecnología_
+
+### Algoritmo 1:
+En el primer algoritmo, basado en la heuristica de estanterías, observamos una complejidad de n log(n) + n + const. El n log(n) representa el ordenamiento por alturas que necesita el algoritmo, el n representa el recorrido del arreglo, y el const son las condiciones para su posicionamiento en el contenedor; por lo que resulta ser **O(n log(n))**. 
+
+### Algoritmo 2:
+André tu mismo eres :'V
+
+### Algoritmo 3:
+En el tercer algoritmo, basado en un ordenamiento por volumen, contemplamos que la complejidad es n log(n) + n + const. El n log(n) representa el ordenamiento por volumen que requiere el algoritmo, el n representa el recorrido del arreglo, y el const son las condiciones para su posicionamiento en el contenedor; por lo que resulta ser **O(n log(n))**.
+
+![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/grafico.png)
 
 Saber la complejidad algorítmica es de suma importancia en un contexto real, ya que podremos saber si con cantidades mayores de datos el algoritmo funcionará rápidamente. El conocer la complejidad algorítmica de cada algoritmo nos ayudará a escoger una mejor opción de solución para algún problema, buscando siempre que demoré la menor cantidad de tiempo.
 ## Diseño de Aplicativo para Pruebas
-_Presenta pseudocódigo de algoritmos que resuelvan el problema tratado, y demuestra responsabilidad en el diseño, implementación y validación de la solución y casos de prueba._
-
 Primer pseudocodigo:
 
 ```python
    def NFDH(arr, an, al, la) 
+    OrdenarPorAltura(arr)
     nC = 1
     volumen = arr[0].ancho * arr[0].alto * arr[0].largo 
     arr[0].C = nC
@@ -108,7 +117,7 @@ Primer pseudocodigo:
             
     return arr, nC, volumen
 ```
-
+Segundo pseudocodigo:
 ```python
 def Algoritmo2(cajas, contenedorW, contenedorH, contenedorL):
     quickSort(cajas,0,len(cajas)-1)
@@ -160,8 +169,10 @@ def Algoritmo2(cajas, contenedorW, contenedorH, contenedorL):
     return cajas, contenedor, volumen
 ```
 
+Tercer pseudocodigo:
 ```python
 def Algoritmo3(arr, an, al, la)
+    OrdenarPorVolumen(arr)
     nC = 1
     volumen = arr[0].ancho * arr[0].alto * arr[0].largo 
     arr[0].C = nC
@@ -227,6 +238,7 @@ def Algoritmo3(arr, an, al, la)
 ```
 ## Validación de Resultados y Discusión
 _Muestra tablas comparativas del consumo de recursos de memoria y tiempo._
+
 ## Conclusiones y Trabajos Futuros
 _Emite juicios considerando el impacto de la solución propuesta en el contexto global, impacto social, ambiental y económico_
 ## Conclusiones
