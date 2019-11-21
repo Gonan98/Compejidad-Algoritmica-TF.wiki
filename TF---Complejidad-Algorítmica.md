@@ -49,7 +49,7 @@ Este Algoritmo de empaquetamiento en 3D consiste en ordenar un conjunto de cajas
 En el primer algoritmo, basado en la heuristica de estanterías, observamos una complejidad de n log(n) + n + const. El n log(n) representa el ordenamiento por alturas que necesita el algoritmo, el n representa el recorrido del arreglo, y el const son las condiciones para su posicionamiento en el contenedor; por lo que resulta ser **O(n log(n))**. 
 
 ### Algoritmo 2:
-En el segundo algoritmo, se observa un empaquetado por bloque adyacente, al inicio todos los bloques se ordenan de mayor a menor con respecto a su volúmen, esto tiene una complejidad en el peor caso de O(n^2), luego con un for se ordena el primero, de ahi 3 fors siguientes ordenan uno adyacente al eje "X", otro al eje "Y" y por ultimo al eje "Z" todo esto tiene una complejidad en el peor caso de 6n^3 + n^2 + 30n + 4, en resumen O(n^3).
+En el segundo algoritmo, se observa un empaquetado por bloque adyacente, al inicio todos los bloques se ordenan de mayor a menor con respecto a su volúmen, esto tiene una complejidad en el peor caso de O(n^2), luego con un for se ordena el primero, de ahi 3 fors siguientes ordenan uno adyacente al eje "X", otro al eje "Y" y por ultimo al eje "Z" todo esto tiene una complejidad en el peor caso de 6n^3 + n^2 + 30n + 4, en resumen **O(n^3)**.
 
 ### Algoritmo 3:
 En el tercer algoritmo, basado en un ordenamiento por volumen, contemplamos que la complejidad es n log(n) + n + const. El n log(n) representa el ordenamiento por volumen que requiere el algoritmo, el n representa el recorrido del arreglo, y el const son las condiciones para su posicionamiento en el contenedor; por lo que resulta ser **O(n log(n))**.
