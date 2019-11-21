@@ -252,13 +252,17 @@ En conclusión, la complejidad algorítmica es igual de importante que la eficie
 ## Conclusiones
 _Indicando las ventajas y desventajas de los algoritmos considerados y brindando opiniones sobre los resultados obtenidos_
 
-### Ventaja
+### Ventajas
 El algoritmo 1 es sumamente rápido, esto debido a que recorre el arreglo solo una vez luego de haberlo ordenado. En tiempo es el que mejor rindió entre los tres algoritmos.
+
+El algoritmo 2 busca la mejor forma de empaquetar un bloque, comprueba si cada bloque cabe con cada rotacion. De está forma busca reducir el espacio desperdiciado del contenedor.
 
 El algoritmo 3 es relativamente rápido, ya que para una prueba de 100000 cajas lo puede empacar en un promedio de 1,5 segundos y comparado con los dos algoritmos restante, en cuestión de tiempo, este se ubica al medio
 
-### Desventaja
+### Desventajas
 El algoritmo 1 desperdicia mucho espacio del contenedor. La heurística por alturas o estanterías hace que mucho espacio en algunas zonas no sean ocupados.
+
+El algoritmo 2 realiza muchas comparaciones debido a que busca la mejor orientacion para empacar, lo que lo hace mucho más lento cuando se tiene que empaquetar miles de bloques.
 
 El algoritmo 3 desperdicia gran cantidad de espacio que puede ser utilizado por cajas de menor volumen, esto se da cuando el algoritmo marca como límite el x máximo y el y máximo.
 
@@ -271,7 +275,3 @@ Github: https://github.com/Gonan98/Compejidad-Algoritmica-TF
 Erlebach, T., & Persiano, G. (Eds.). (2006). Approximation and Online Algorithms: Third International Workshop, WAOA 2005, Palma de Mallorca, Spain, October 6-7, 2005, Revised Selected Papers (Vol. 3879). Springer.
 
 Maarouf W.F., Barbar A.M., Owayjan M.J. (2008) A New Heuristic Algorithm for the 3D Bin Packing Problem. In: Elleithy K. (eds) Innovations and Advanced Techniques in Systems, Computing Sciences and Software Engineering. Springer, Dordrecht https://link.springer.com/chapter/10.1007/978-1-4020-8735-6_64#citeas
-
- 
-
-
