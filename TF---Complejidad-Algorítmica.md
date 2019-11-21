@@ -247,7 +247,8 @@ Como se puede observar para el algoritmo 2 el tiempo de espera para 10000 y 1000
 En uso de memoria, el algoritmo 1 es el que menor recursos de memoria solicita. Teniendo un máximo de 129 Mb aproximadamente cuando tenemos 100000 cajas.
 
 ## Conclusiones y Trabajos Futuros
-_Emite juicios considerando el impacto de la solución propuesta en el contexto global, impacto social, ambiental y económico_
+En conclusión, la complejidad algorítmica es igual de importante que la eficiencia del algoritmo. Ya que en un contexto real se procesan millones de datos, y estos tienen que ser procesados de la manera más rápida posible.  Si un algoritmo es muy tardado no se puede hablar de una solución escalable en un ámbito real.
+
 ## Conclusiones
 _Indicando las ventajas y desventajas de los algoritmos considerados y brindando opiniones sobre los resultados obtenidos_
 
