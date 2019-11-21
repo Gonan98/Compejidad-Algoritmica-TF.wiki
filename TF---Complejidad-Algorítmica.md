@@ -250,6 +250,13 @@ En uso de memoria, el algoritmo 1 es el que menor recursos de memoria solicita. 
 _Emite juicios considerando el impacto de la solución propuesta en el contexto global, impacto social, ambiental y económico_
 ## Conclusiones
 _Indicando las ventajas y desventajas de los algoritmos considerados y brindando opiniones sobre los resultados obtenidos_
+
+Ventaja
+El algoritmo 3 es relativamente rápido, ya que para una prueba de 100000 cajas lo puede empacar en un promedio de 1,5 segundos y comparado con los dos algoritmos restante, en cuestión de tiempo, este se ubica al medio
+
+Desventaja
+El algoritmo 3 desperdicia gran cantidad de espacio que puede ser utilizado por cajas de menor volumen, esto se da cuando el algoritmo marca como límite el x máximo y el y máximo.
+
 ## Anexos
 ## Bibliografía
 Maarouf W.F., Barbar A.M., Owayjan M.J. (2008) A New Heuristic Algorithm for the 3D Bin Packing Problem. In: Elleithy K. (eds) Innovations and Advanced Techniques in Systems, Computing Sciences and Software Engineering. Springer, Dordrecht https://link.springer.com/chapter/10.1007/978-1-4020-8735-6_64#citeas
