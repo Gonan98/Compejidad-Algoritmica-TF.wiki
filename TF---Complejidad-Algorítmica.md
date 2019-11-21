@@ -25,7 +25,6 @@ Una vez completado una fila de piezas, se generará una nueva fila en el máximo
 
 (1)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/NFDH2.png)
 (2)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/NFDH3.png)
-
 (3)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/NFDH4.png)
 
 ### Algoritmo 2
@@ -35,6 +34,7 @@ Este algoritmo es un empaquetamiento el cual empaca 3 cajas a partir de una caja
 (vista lateral)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/empaquetado2_2.PNG)
 (vista de arriba)![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/empaquetado2_5.PNG)
 ![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/empaquetado2_1.PNG)
+
 ### Algoritmo 3
 Este Algoritmo de empaquetamiento en 3D consiste en ordenar un conjunto de cajas de mayor a menor volumen, luego la primera caja debe ser coloca en la coordenada 0, 0, 0 y la siguiente caja se coloca encima. Se debe obtener el mayor ancho y largo, los cuales nos permitirán colocar las cajas en la siguiente fila y columna respectivamente. Cuando la caja sobrepase la altura del contenedor debe ser colocado en la siguiente fila, tomando en consideración el ancho máximo y así hasta terminar toda la columna. Finalmente al pasar a la siguiente columna se debe considerar el largo máximo como coordenada x de la caja. Este proceso se repetirá hasta colocar las demás cajas.
 
@@ -49,7 +49,7 @@ Este Algoritmo de empaquetamiento en 3D consiste en ordenar un conjunto de cajas
 En el primer algoritmo, basado en la heuristica de estanterías, observamos una complejidad de n log(n) + n + const. El n log(n) representa el ordenamiento por alturas que necesita el algoritmo, el n representa el recorrido del arreglo, y el const son las condiciones para su posicionamiento en el contenedor; por lo que resulta ser **O(n log(n))**. 
 
 ### Algoritmo 2:
-André tu mismo eres :'V
+En el segundo algoritmo, se observa un empaquetado por bloque adyacente, al inicio todos los bloques se ordenan de mayor a menor con respecto a su volúmen, esto tiene una complejidad en el peor caso de O(n^2), luego con un for se ordena el primero, de ahi 3 fors siguientes ordenan uno adyacente al eje "X", otro al eje "Y" y por ultimo al eje "Z" todo esto tiene una complejidad en el peor caso de 6n^3 + n^2 + 30n + 4, en resumen O(n^3).
 
 ### Algoritmo 3:
 En el tercer algoritmo, basado en un ordenamiento por volumen, contemplamos que la complejidad es n log(n) + n + const. El n log(n) representa el ordenamiento por volumen que requiere el algoritmo, el n representa el recorrido del arreglo, y el const son las condiciones para su posicionamiento en el contenedor; por lo que resulta ser **O(n log(n))**.
