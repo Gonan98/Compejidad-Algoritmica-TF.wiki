@@ -251,10 +251,10 @@ _Emite juicios considerando el impacto de la solución propuesta en el contexto 
 ## Conclusiones
 _Indicando las ventajas y desventajas de los algoritmos considerados y brindando opiniones sobre los resultados obtenidos_
 
-Ventaja
+### Ventaja
 El algoritmo 3 es relativamente rápido, ya que para una prueba de 100000 cajas lo puede empacar en un promedio de 1,5 segundos y comparado con los dos algoritmos restante, en cuestión de tiempo, este se ubica al medio
 
-Desventaja
+### Desventaja
 El algoritmo 3 desperdicia gran cantidad de espacio que puede ser utilizado por cajas de menor volumen, esto se da cuando el algoritmo marca como límite el x máximo y el y máximo.
 
 ## Anexos
