@@ -252,5 +252,8 @@ _Emite juicios considerando el impacto de la solución propuesta en el contexto 
 _Indicando las ventajas y desventajas de los algoritmos considerados y brindando opiniones sobre los resultados obtenidos_
 ## Anexos
 ## Bibliografía
+Maarouf W.F., Barbar A.M., Owayjan M.J. (2008) A New Heuristic Algorithm for the 3D Bin Packing Problem. In: Elleithy K. (eds) Innovations and Advanced Techniques in Systems, Computing Sciences and Software Engineering. Springer, Dordrecht https://link.springer.com/chapter/10.1007/978-1-4020-8735-6_64#citeas
+
+ 
 
 
