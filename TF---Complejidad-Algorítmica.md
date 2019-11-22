@@ -242,6 +242,12 @@ Se realizó pruebas de memoria y tiempo para n = {100, 1000, 10000, 100000}, don
 
 ![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/tabla.png)
 
+Obteniendo los siguientes gráficos:
+
+![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/barras%20tiempo.png)
+
+![](https://github.com/Gonan98/Compejidad-Algoritmica-TF/blob/master/Im%C3%A1genes/barras%20memoria.png)
+
 Como se puede observar para el algoritmo 2 el tiempo de espera para 10000 y 100000 cajas es mayor a 1 hora, sin embargo los demás algoritmos promedian el segundo para 100000 cajas.
 
 En uso de memoria, el algoritmo 1 es el que menor recursos de memoria solicita. Teniendo un máximo de 129 Mb aproximadamente cuando tenemos 100000 cajas.
