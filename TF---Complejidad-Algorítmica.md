@@ -250,7 +250,6 @@ En uso de memoria, el algoritmo 1 es el que menor recursos de memoria solicita. 
 En conclusión, la complejidad algorítmica es igual de importante que la eficiencia del algoritmo. Ya que en un contexto real se procesan millones de datos, y estos tienen que ser procesados de la manera más rápida posible.  Si un algoritmo es muy tardado no se puede hablar de una solución escalable en un ámbito real.
 
 ## Conclusiones
-_Indicando las ventajas y desventajas de los algoritmos considerados y brindando opiniones sobre los resultados obtenidos_
 
 ### Ventajas
 El algoritmo 1 es sumamente rápido, esto debido a que recorre el arreglo solo una vez luego de haberlo ordenado. En tiempo es el que mejor rindió entre los tres algoritmos.
